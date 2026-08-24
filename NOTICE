@@ -1,0 +1,12 @@
+Cynora Desktop
+
+This distribution includes software derived from Eigent:
+https://github.com/eigent-ai/eigent
+
+Vendored package version: 1.0.2
+Vendored upstream commit: 38f52c0428f33da800c7017549cacd716f1c389e
+
+Upstream copyright and attribution notices are retained. The upstream package
+metadata declares the package as MIT-licensed. The upstream LICENSE file and
+source-file headers contain Apache License 2.0 terms. See LICENSE and the
+individual source files for the terms that accompany the vendored code.

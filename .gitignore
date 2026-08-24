@@ -1,0 +1,28 @@
+# Secrets & local config
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Databases & local data
+*.db
+*.sqlite*
+chroma_db/
+data/*.sqlite*
+
+# Deps & builds
+node_modules/
+venv/
+.venv/
+__pycache__/
+dist/
+build/
+.next/
+
+# Local tooling state
+.claude/
+.hermes_home/
+*.log

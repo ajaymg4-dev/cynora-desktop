@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites name="vitest tests" tests="11" failures="0" errors="0" time="1.889">
+    <testsuite name="src/store/projectStore.test.ts" timestamp="2026-08-01T23:48:24.063Z" hostname="pop-os" tests="7" failures="0" errors="0" skipped="0" time="0.017746057">
+        <testcase classname="src/store/projectStore.test.ts" name="projectStore runtime shape &gt; appends project runs into the same primary chat store" time="0.006264131">
+            <system-out>
+Create Task 1785628104016-2893
+[store] Creating a new project
+Create Task task_a
+Create Task task_b
+
+            </system-out>
+        </testcase>
+        <testcase classname="src/store/projectStore.test.ts" name="projectStore runtime shape &gt; stores and returns the per-project model selection" time="0.001225512">
+            <system-out>
+Create Task 1785628104019-446
+[store] Creating a new project
+
+            </system-out>
+        </testcase>
+        <testcase classname="src/store/projectStore.test.ts" name="projectStore runtime shape &gt; falls back to the space meta when the runtime project is gone" time="0.000840947">
+            <system-out>
+Create Task 1785628104020-651
+[store] Creating a new project
+
+            </system-out>
+        </testcase>
+        <testcase classname="src/store/projectStore.test.ts" name="projectStore runtime shape &gt; keeps stale project runtime while one of its tasks has an active SSE stream" time="0.002622313">
+            <system-out>
+Create Task 1785628104020-4110
+[store] Creating a new project
+Create Task task_live
+
+            </system-out>
+        </testcase>
+        <testcase classname="src/store/projectStore.test.ts" name="projectStore runtime shape &gt; evicts a stale project runtime on a later transition after active SSE is gone" time="0.001451567">
+            <system-out>
+Create Task 1785628104023-5129
+[store] Creating a new project
+Create Task task_finished
+
+            </system-out>
+        </testcase>
+        <testcase classname="src/store/projectStore.test.ts" name="projectStore runtime shape &gt; merges missing history into a background remote Project without stealing focus" time="0.00331988">
+            <system-out>
+Create Task 1785628104025-1147
+[store] Creating a new project
+Create Task 1785628104025-2494
+[store] Creating a new project
+Create Task task_remote
+Create Task task_old
+
+            </system-out>
+        </testcase>
+        <testcase classname="src/store/projectStore.test.ts" name="projectStore runtime shape &gt; does not start a second remote history merge while one is already loading" time="0.000990743">
+            <system-out>
+Create Task 1785628104028-7947
+[store] Creating a new project
+
+            </system-out>
+        </testcase>
+    </testsuite>
+    <testsuite name="src/store/spaceStore.test.ts" timestamp="2026-08-01T23:48:24.065Z" hostname="pop-os" tests="4" failures="0" errors="0" skipped="0" time="0.759770405">
+        <testcase classname="src/store/spaceStore.test.ts" name="spaceStore user scoping &gt; removes spaces and project metadata from the previous signed-in user" time="0.003022313">
+        </testcase>
+        <testcase classname="src/store/spaceStore.test.ts" name="spaceStore user scoping &gt; hydrates new accounts with one blank space and hides empty legacy rows" time="0.752950557">
+            <system-out>
+🌐 i18next is made possible by our own product, Locize — consider powering your project with managed localization (AI, CDN, integrations): https://locize.com 💙
+
+            </system-out>
+        </testcase>
+        <testcase classname="src/store/spaceStore.test.ts" name="spaceStore user scoping &gt; keeps the previously selected active space when hydrating existing spaces" time="0.001025236">
+        </testcase>
+        <testcase classname="src/store/spaceStore.test.ts" name="spaceStore user scoping &gt; creates a blank space for legacy migrations and selects it on first hydrate" time="0.001211757">
+        </testcase>
+    </testsuite>
+</testsuites>
